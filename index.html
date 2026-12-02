@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vote UIYA - Président des Étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🗳️ Vote UIYA</h1>
+    <p>Élection du Président des Étudiants - Année 2026</p>
+  </header>
+
+  <main>
+    <!-- FORMULAIRE -->
+    <section class="card">
+      <h2>Vote pour ton candidat</h2>
+      <form id="voteForm">
+        <label>Nom complet</label>
+        <input type="text" id="nom" placeholder="Ex: Caleb Oka" required>
+
+        <label>Matricule UIYA</label>
+        <input type="text" id="matricule" placeholder="Ex: UIYA-2026-001" required>
+
+        <label>Choisis ton candidat :</label>
+        <div class="candidats">
+          <label class="candidat">
+            <input type="radio" name="candidat" value="Awa Diallo" required>
+            <img src="https://i.pravatar.cc/100?img=47" alt="Awa">
+            <strong>Awa Diallo</strong>
+            <span>Licence 3 Droit</span>
+          </label>
+
+          <label class="candidat">
+            <input type="radio" name="candidat" value="Koffi Mensah">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Koffi">
+            <strong>Koffi Mensah</strong>
+            <span>Licence 2 Informatique</span>
+          </label>
+
+          <label class="candidat">
+            <input type="radio" name="candidat" value="Mariam Koné">
+            <img src="https://i.pravatar.cc/100?img=32" alt="Mariam">
+            <strong>Mariam Koné</strong>
+            <span>Master 1 Gestion</span>
+          </label>
+        </div>
+
+        <button type="submit" id="btnVote">Voter ✅</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <!-- RÉSULTATS -->
+    <section class="card">
+      <h2>Résultats en direct</h2>
+      <button id="btnResultats" type="button">Voir les résultats</button>
+      <div id="resultats"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projet UIYA - Équipe : Caleb Oka (Lead/HTML) - CSS - JS - PHP</p>
+  </footer>
+
+  <script src="js/vote.js"></script>
+</body>
+</html>
