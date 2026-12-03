@@ -35,7 +35,7 @@ form.addEventListener('submit', async (e) => {
   formData.append('candidat', candidat.value);
 
   try {
-    const res = await fetch('php/vote.php', { method: 'POST', body: formData });
+    const res = await fetch('php/api.php', { method: 'POST', body: formData });
     const data = await res.json();
 
     if (data.success) {
@@ -56,7 +56,7 @@ form.addEventListener('submit', async (e) => {
 
 // Résultats
 async function chargerResultats() {
-  const res = await fetch('php/resultats.php');
+  const res = await fetch('php/api.php');
   const data = await res.json();
   const div = document.getElementById('resultats');
   div.innerHTML = "";
