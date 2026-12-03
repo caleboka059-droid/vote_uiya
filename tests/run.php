@@ -10,7 +10,7 @@ foreach (['index.html', 'vote.js', 'php/api.php'] as $f) {
     }
 }
 // Test syntaxe PHP
-exec('php -l ' . __DIR__ . '/../php/api.php', $out, $code);
+exec('php -l "' . __DIR__ . '/../php/api.php"', $out, $code);
 if ($code !== 0) {
     echo "ERREUR SYNTAXE php/api.php\n";
     $ok = false;
